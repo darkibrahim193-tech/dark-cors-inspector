@@ -10,7 +10,6 @@ __title__ = "Bug Bounty Hunter & Cyber Security Expert"
 
 GITHUB_URL = "https://github.com/darkibrahim193-tech"
 GITHUB_REPO = "https://github.com/darkibrahim193-tech/dark-cors-inspector"
-FACEBOOK_URL = "https://www.facebook.com/profile.php?id=61580661413217"
 TELEGRAM_URL = "https://t.me/Hunter_1B4H14"
 TELEGRAM_USER = "@Hunter_1B4H14"
 

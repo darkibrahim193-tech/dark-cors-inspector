@@ -8,7 +8,6 @@ from config.settings import (
     __author__,
     __title__,
     __version__,
-    FACEBOOK_URL,
     GITHUB_URL,
     TELEGRAM_URL,
 )
@@ -31,7 +30,6 @@ def show_banner(console: Console) -> None:
         f"Telegram: {TELEGRAM_URL}",
         title="DARK IBRAHIM", border_style="cyan",
     ))
-    console.print(f"[dim]Facebook: {FACEBOOK_URL}[/dim]\n")
 
 
 def about_text() -> str:
@@ -40,7 +38,6 @@ def about_text() -> str:
         f"DARK CORS INSPECTOR v{__version__}\n"
         f"Developer: {__author__} — {__title__}\n"
         f"GitHub: {GITHUB_URL}\n"
-        f"Facebook: {FACEBOOK_URL}\n"
         f"Telegram: {TELEGRAM_URL}\n\n"
         "Probes a website with hostile Origin headers and reads the real\n"
         "Access-Control-* reply:\n"
